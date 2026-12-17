@@ -97,6 +97,16 @@ export function buildCity() {
       leaves.setColorAt(i*2+crown,color.set(['#6d7954','#4e6547','#718053'][i%3]));
     }
   });
+  // Calle Carmona and the approach to the north gallery.
+  paving.box([-12,y+.025,-114],[33,.21,16.5],'#bca991');
+  paving.box([-12,y+.13,-122.15],[33,.095,1.45],'#c8b59b');
+  for (let i=0;i<9;i++) {
+    details.box([-16.6+i*1.03,y+.064,-127.15],[.43,.016,7.6],'#d9ccb0');
+  }
+  for (const x of [-27, 5]) {
+    details.beam([x,y,-117],[x,y+3.15,-117],.063,'#655c51');
+    details.box([x,y+3.19,-117],[.45,.21,.51],'#cebd9d');
+  }
   const ridge=-277,ridgeZ=-258;
   details.box([ridge,71,ridgeZ],[3.1,21.8,3.2],'#bbb5a6');
   details.box([ridge,76.4,ridgeZ],[12,2.8,3.2],'#beb8ac');
