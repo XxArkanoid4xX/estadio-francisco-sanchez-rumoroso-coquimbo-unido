@@ -66,3 +66,9 @@ Vercel compila con el preset Vite y sirve `dist`. El proyecto funciona sin varia
 ## Límites de precisión
 
 Las fotografías y publicaciones permiten reconstruir la silueta y el funcionamiento espacial. Quedan pendientes una planimetría ejecutada y un inventario oficial que confirmen cada numeración, altura, pasillo, baranda y obstrucción. Los códigos, el reparto de filas y los colores detallados son referenciales. La orientación y las distancias corresponden a la reconstrucción digital. La pista, los accesos, los palcos, las áreas de prensa, las luminarias y el entorno urbano se representan de forma aproximada. La plataforma está destinada a visualizar perspectivas antes de la visita.
+
+## Luz del partido y alrededores
+
+El simulador calcula la posición solar con SunCalc y la hora civil de Chile. Su eje de cancha utiliza una orientación cartográfica aproximada de -24,9° respecto al norte geográfico. La exposición individual cruza la geometría de la escena a la altura de ojos. Dos proyectores de referencia aportan sombras y el resto completa la cobertura visual. La intensidad es ilustrativa. [Cancha en OpenStreetMap](https://www.openstreetmap.org/way/86259223).
+
+El entorno modela la llegada hacia la Galería Norte desde Carmona con un frente urbano y una explanada orientativa. La estimación de sombra usa los módulos de cubierta del recinto. [Memoria de obras del MOP](https://arquitectura.mop.gob.cl/uploads/sites/6/2024/11/memoria-arq-obras.pdf).
